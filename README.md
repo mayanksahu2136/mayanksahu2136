@@ -151,17 +151,47 @@ Contributing to visual design, branding creatives and team coordination.
 
 </div>
 
+
 ## `07` / GITHUB SIGNAL
 
 <div align="center">
-<img src="assets/neural-activity.svg" width="100%" alt="Animated neural network illustration"/>
-<br/><sub>A visual metaphor for learning, experimentation and connected ideas — not a live contribution-data chart.</sub>
-<br/><br/>
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=mayanksahu2136&show_icons=true&hide_border=true&bg_color=0B1020&title_color=65DDF2&icon_color=9B8CFF&text_color=DCE7F5&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=mayanksahu2136&hide_border=true&background=0B1020&ring=65DDF2&fire=9B8CFF&currStreakLabel=65DDF2&sideLabels=DCE7F5&dates=9AA9BD" alt="GitHub contribution streak"/>
+
+**GitHub Statistics**
+
+<img
+  src="https://github-stats-extended.vercel.app/api?username=mayanksahu2136&show_icons=true&hide_border=true&bg_color=0B1020&title_color=65DDF2&icon_color=9B8CFF&text_color=DCE7F5&rank_icon=github"
+  width="49%"
+  alt="Mayank's GitHub statistics"
+/>
+
+<img
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=mayanksahu2136&layout=compact&hide_border=true&bg_color=0B1020&title_color=65DDF2&text_color=DCE7F5"
+  width="49%"
+  alt="Most used programming languages"
+/>
+
 <br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mayanksahu2136&bg_color=0B1020&color=DCE7F5&line=65DDF2&point=9B8CFF&area=true&hide_border=true" width="96%" alt="GitHub activity graph"/>
+
+**GitHub Contribution Activity**
+
+<img
+  src="https://github-act-graph.rodriaum.com/graph?username=mayanksahu2136&bg_color=0B1020&color=DCE7F5&line=65DDF2&point=9B8CFF&area=true&hide_border=true"
+  width="96%"
+  alt="Mayank's GitHub activity graph"
+/>
+
+<br/>
+
+<img
+  src="assets/neural-activity.svg"
+  width="96%"
+  alt="Neural network illustration"
+/>
+
+<sub>A visual metaphor for learning, experimentation and connected ideas.</sub>
+
 </div>
+
 
 ## `08` / CONNECT
 
