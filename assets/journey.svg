@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="270" viewBox="0 0 1100 270">
+<rect width="1100" height="270" rx="18" fill="#0B1020"/>
+<path d="M90 105H1010" stroke="#53627B" stroke-width="3"/>
+<path d="M90 105H1010" stroke="#65DDF2" stroke-width="2" stroke-dasharray="8 12" opacity=".65"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g><circle cx="120" cy="105" r="10" fill="#65DDF2"/><text x="120" y="65" fill="#65DDF2" font-size="15" font-weight="bold">2024</text><text x="120" y="145" fill="#F1F5F9" font-size="15">B.Tech begins</text><text x="120" y="168" fill="#AAB8CC" font-size="12">Computer Science</text></g>
+<g><circle cx="400" cy="105" r="10" fill="#A78BFA"/><text x="400" y="65" fill="#A78BFA" font-size="15" font-weight="bold">2025</text><text x="400" y="145" fill="#F1F5F9" font-size="15">ENIGMA</text><text x="400" y="168" fill="#AAB8CC" font-size="12">Design team</text></g>
+<g><circle cx="680" cy="105" r="10" fill="#65DDF2"/><text x="680" y="65" fill="#65DDF2" font-size="15" font-weight="bold">MAY–JUN 2026</text><text x="680" y="145" fill="#F1F5F9" font-size="15">MNNIT internship</text><text x="680" y="168" fill="#AAB8CC" font-size="12">AI / ML</text></g>
+<g><circle cx="960" cy="105" r="10" fill="#A78BFA"/><text x="960" y="65" fill="#A78BFA" font-size="15" font-weight="bold">2026</text><text x="960" y="145" fill="#F1F5F9" font-size="15">Hackathon milestones</text><text x="960" y="168" fill="#AAB8CC" font-size="12">UHACK · YUKTI · SANKALP</text></g>
+<text x="550" y="232" fill="#65DDF2" font-size="13" letter-spacing="3">A JOURNEY OF CONTINUOUS BUILDING</text>
+</g></svg>

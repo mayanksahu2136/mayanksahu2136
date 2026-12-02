@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="245" viewBox="0 0 1100 245" role="img" aria-labelledby="t d">
+<title id="t">Neural activity illustration</title><desc id="d">Animated connected nodes representing experimentation and learning, not live GitHub contribution data.</desc>
+<defs><linearGradient id="b" x2="1"><stop stop-color="#0B1020"/><stop offset="1" stop-color="#17132B"/></linearGradient><linearGradient id="g"><stop stop-color="#65DDF2"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+<rect width="1100" height="245" rx="18" fill="url(#b)"/>
+<g stroke="url(#g)" stroke-width="1.4" stroke-opacity=".5" fill="none">
+<path d="M90 122L220 60L355 105L490 45L625 112L760 55L900 115L1030 65"/>
+<path d="M90 122L220 190L355 105L490 195L625 112L760 185L900 115L1030 185"/>
+<path d="M220 60L220 190M355 105L490 45M490 45L490 195M625 112L760 55M760 55L760 185M900 115L1030 65"/>
+</g>
+<g fill="#65DDF2">
+<circle cx="90" cy="122" r="5"/><circle cx="220" cy="60" r="5"/><circle cx="220" cy="190" r="5"/><circle cx="355" cy="105" r="6"/><circle cx="490" cy="45" r="5"/><circle cx="490" cy="195" r="5"/><circle cx="625" cy="112" r="7"/><circle cx="760" cy="55" r="5"/><circle cx="760" cy="185" r="5"/><circle cx="900" cy="115" r="6"/><circle cx="1030" cy="65" r="5"/><circle cx="1030" cy="185" r="5"/>
+</g>
+<g fill="none" stroke="#A78BFA" stroke-width="2">
+<circle cx="355" cy="105" r="13"><animate attributeName="r" values="8;17;8" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="625" cy="112" r="16"><animate attributeName="r" values="10;20;10" dur="2.6s" repeatCount="indefinite"/></circle>
+<circle cx="900" cy="115" r="13"><animate attributeName="r" values="8;17;8" dur="3.4s" repeatCount="indefinite"/></circle>
+</g>
+<g font-family="Arial,sans-serif"><text x="35" y="32" fill="#65DDF2" font-size="12" letter-spacing="3">NEURAL ACTIVITY / IDEAS IN MOTION</text><text x="35" y="226" fill="#AAB8CC" font-size="12">LEARN  ·  EXPERIMENT  ·  CONNECT  ·  BUILD</text></g>
+</svg>
