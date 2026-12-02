@@ -152,35 +152,50 @@ Contributing to visual design, branding creatives and team coordination.
 </div>
 
 
+
 ## `07` / GITHUB SIGNAL
 
 <div align="center">
 
-**GitHub Statistics**
+**⚡ GITHUB OVERVIEW**
 
 <img
-  src="https://github-stats-extended.vercel.app/api?username=mayanksahu2136&show_icons=true&hide_border=true&bg_color=0B1020&title_color=65DDF2&icon_color=9B8CFF&text_color=DCE7F5&rank_icon=github"
-  width="49%"
-  alt="Mayank's GitHub statistics"
+  src="https://ghstats.dev/api/card?username=mayanksahu2136&bg=0B1020&text=DCE7F5&title_color=65DDF2&icon_color=9B8CFF&hide_border=true&show_icons=true"
+  width="96%"
+  alt="Complete GitHub overview statistics"
 />
 
+<br/><br/>
+
+**🔥 CONTRIBUTION STREAK**
+
 <img
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=mayanksahu2136&layout=compact&hide_border=true&bg_color=0B1020&title_color=65DDF2&text_color=DCE7F5"
-  width="49%"
+  src="https://streak-stats.demolab.com/?user=mayanksahu2136&hide_border=true&background=0B1020&ring=65DDF2&fire=9B8CFF&currStreakLabel=65DDF2&sideLabels=DCE7F5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9AA9BD&stroke=25324A"
+  width="96%"
+  alt="Total contributions, current streak and longest streak"
+/>
+
+<br/><br/>
+
+**💻 MOST USED LANGUAGES**
+
+<img
+  src="https://ghstats.dev/api/langs?username=mayanksahu2136&layout=compact&max_langs=8&bg=0B1020&text=DCE7F5&title_color=65DDF2&hide_border=true"
+  width="60%"
   alt="Most used programming languages"
 />
 
-<br/>
+<br/><br/>
 
-**GitHub Contribution Activity**
+**📈 CONTRIBUTION ACTIVITY**
 
 <img
   src="https://github-act-graph.rodriaum.com/graph?username=mayanksahu2136&bg_color=0B1020&color=DCE7F5&line=65DDF2&point=9B8CFF&area=true&hide_border=true"
   width="96%"
-  alt="Mayank's GitHub activity graph"
+  alt="GitHub contribution activity graph"
 />
 
-<br/>
+<br/><br/>
 
 <img
   src="assets/neural-activity.svg"
@@ -188,7 +203,7 @@ Contributing to visual design, branding creatives and team coordination.
   alt="Neural network illustration"
 />
 
-<sub>A visual metaphor for learning, experimentation and connected ideas.</sub>
+<sub>A visual metaphor for learning, experimentation and connected ideas — not a live contribution chart.</sub>
 
 </div>
 
