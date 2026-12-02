@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+<rect width="1000" height="330" rx="18" fill="#0B1020" stroke="#35445E"/>
+<rect width="1000" height="42" rx="18" fill="#151D31"/><circle cx="25" cy="21" r="6" fill="#F87171"/><circle cx="46" cy="21" r="6" fill="#FBBF24"/><circle cx="67" cy="21" r="6" fill="#34D399"/>
+<g font-family="monospace" font-size="18"><text x="28" y="88" fill="#65DDF2">$ whoami</text><text x="28" y="124" fill="#F1F5F9">Mayank Sahu</text><text x="28" y="170" fill="#65DDF2">$ focus --current</text><text x="28" y="206" fill="#DCE7F5">AI/ML · Full-stack engineering · Interactive 3D</text><text x="28" y="252" fill="#65DDF2">$ status</text><text x="28" y="288" fill="#A78BFA">Learning, building and shipping projects...</text></g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="190" viewBox="0 0 1100 190">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B1020"/><stop offset="1" stop-color="#211638"/></linearGradient><linearGradient id="a"><stop stop-color="#65DDF2"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+<rect width="1100" height="190" rx="18" fill="url(#bg)" stroke="#35445E"/>
+<g fill="none" stroke="url(#a)" stroke-opacity=".5"><path d="M820 25L900 80L1000 35L1060 105L950 160L850 130Z"/><circle cx="900" cy="80" r="28"/><circle cx="1000" cy="35" r="12"/><circle cx="950" cy="160" r="17"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="48" y="43" fill="#65DDF2" font-size="12" letter-spacing="3">SELECTED PROJECT / 02</text><text x="48" y="100" fill="#F4F7FF" font-size="36" font-weight="bold">SOCIAL SHIELD</text><text x="50" y="132" fill="#AAB8CC" font-size="16">AI-ASSISTED SUSPICIOUS ACCOUNT DETECTION</text><text x="50" y="164" fill="#65DDF2" font-size="13" letter-spacing="2">ML  ·  NLP  ·  OCR</text></g></svg>
