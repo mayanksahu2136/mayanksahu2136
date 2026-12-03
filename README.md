@@ -14,7 +14,7 @@
 
 ---
 
-## `01` / ABOUT
+## ABOUT
 
 I'm **Mayank Sahu**, a Computer Science & Engineering student and developer interested in building useful technology. I work across AI/ML, full-stack development and interactive digital experiences — taking ideas from an initial concept to working projects.
 
@@ -30,7 +30,7 @@ I'm **Mayank Sahu**, a Computer Science & Engineering student and developer inte
 <img src="assets/terminal.svg" width="96%" alt="Developer terminal introduction"/>
 </div>
 
-## `02` / WHAT I BUILD
+## WHAT I BUILD
 
 <table>
 <tr>
@@ -63,7 +63,7 @@ Learning about cybersecurity, identity and access management, and safer digital 
 </tr>
 </table>
 
-## `03` / SELECTED BUILDS
+## SELECTED BUILDS
 
 <div align="center">
 <img src="assets/projects/maygamstools.svg" width="100%" alt="MaygamsTools project banner"/>
@@ -109,7 +109,7 @@ A regression-based machine learning project that estimates property prices from 
 
 `Python` `Machine Learning` `Regression`
 
-## `04` / EXPERIENCE
+## EXPERIENCE
 
 **AI/ML Intern** · Innovation & Incubation Hub, MNNIT Foundation — MNNIT Prayagraj  
 *May 2026 – June 2026*
@@ -121,7 +121,7 @@ AI/ML internship experience focused on applied machine-learning work and predict
 
 Contributing to visual design, branding creatives and team coordination.
 
-## `05` / MILESTONES
+## MILESTONES
 
 <div align="center">
 <img src="assets/journey.svg" width="100%" alt="Education, experience and achievement timeline"/>
@@ -137,7 +137,7 @@ Contributing to visual design, branding creatives and team coordination.
 - PBEL 6-Week Virtual Internship in Artificial Intelligence — IBM Developer Skills Network
 - NCC Certificate 'B' — 1 UP CTR NCC Battalion, Prayagraj
 
-## `06` / TOOLKIT
+## TOOLKIT
 
 <div align="center">
 
@@ -153,7 +153,7 @@ Contributing to visual design, branding creatives and team coordination.
 
 
 
-## `07` / GITHUB SIGNAL
+## GITHUB SIGNAL
 
 <div align="center">
 
@@ -198,7 +198,7 @@ Contributing to visual design, branding creatives and team coordination.
 </div>
 
 
-## `08` / CONNECT
+## CONNECT
 
 <div align="center">
 
